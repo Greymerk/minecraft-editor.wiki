@@ -10,5 +10,6 @@
 * Arrow : Create fill start at target block
 * Stick : Fill solid from Start to target block
 * Blaze Rod : Fill Hollow from Start to target block
+* Slime Ball : Fill Ellipsoid from Start to target block
 * Quartz : Replace target block using brush
-* Glowstone : Place brush on target block face.
+* Glowstone Dust : Place brush on target block face.
