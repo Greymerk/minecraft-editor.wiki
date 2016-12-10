@@ -1,3 +1,13 @@
+## Concepts
+
+This mod can be used to generate Shapes using Brushes composed of one or more blocks which are provided based on a selected Brush Pattern. Control over each Brush and Shape is provided through right click actions on vanilla minecraft items which normally do not have associated right click actions.
+
+## Usage
+
+1. Pick a Brush by right clicking on a desired block using a brush creation tool.
+2. Pick a start point.
+3. Pick a Shape end point using a Shape end point tool.
+
 ## Tools
 
 * Flint : Create a brush using target block
