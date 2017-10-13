@@ -11,9 +11,9 @@ This mod can be used to generate Shapes using Brushes composed of one or more bl
 ## Tools
 
 * Block Pickers
-** Flint : Create a brush using target block
-** Feather : Create an Air brush
-** Iron Ingot : Start a jumble brush
+    * Flint : Create a brush using target block
+    * Feather : Create an Air brush
+    * Iron Ingot : Start a jumble brush
 ** Gold Ingot : Start a stripe brush
 ** Bone : Add target block to current brush
 * Block Placers
